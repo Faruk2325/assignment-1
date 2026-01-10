@@ -1,4 +1,4 @@
-body{ 
+body{
 
 background-color: #FFFFFF;
 }
@@ -49,6 +49,9 @@ text-decoration: none;
 padding: 223.5px 140px 116px;
 text-align: center;
 background-image: url("../B13-A01-Knowledge-Vault-main/assets/hero-bg.png");
+background-repeat: no-repeat;
+background-size: cover; 
+background-position: center;
 }
 
 
@@ -138,3 +141,68 @@ padding: 12px 16px; border: 1px solid #FFFFFF; border-radius: 4px; color: #FFFFF
     margin: 0 auto 22px;
 }
 
+.brain {
+    width: 85%;
+    max-width: 1360px;
+  padding: 120px 120px;
+}
+
+.container {
+  margin: 0% auto;
+  display: flex;
+  align-items: center;
+  gap: 80px;
+}
+
+.image {
+  width: 600px;
+  height: 600px;
+  border-radius:1px;
+  padding: 40px;
+  display: flex;
+  align-items: center;  
+ justify-content: center;
+}
+
+
+.content {
+  max-width: 700px;
+  padding-top: 120PX;padding-bottom: 120PX;
+  margin:0% auto;
+}
+
+.label {
+  color: #469165;
+    font-size: 16px;
+
+}
+
+.content h1 {
+  font-size: 48px;font-weight: bold;
+  color: #001931
+}
+
+.description {
+  color:#627382;
+  font-size: 16px;
+  
+
+}
+
+.features {
+  list-style: none;
+  padding: 0%;
+  margin-top: 24px;
+}
+
+.features li {
+font-size: 16px;
+ color: #001931;
+display: flex;
+align-items: center;
+gap: 16px;
+margin-bottom: 16px;
+
+}
+.features i{ color: #30B868;
+}
