@@ -26,7 +26,6 @@ header{
 nav{
     width: 99%;
     max-width: 1600px;
-    border: 1px solid #E6E8EC;
     margin: 0% auto;
     display: flex;
     justify-content: space-between;
@@ -115,17 +114,13 @@ font-size: 16px;
     color: #627382;
 
 }
-
-
-
-/* GRID */
+ 
 .grid {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 24px;
 }
-
-/* CARD */
+ 
 .card {
     background: #FFFFFF;
     padding: 48px;
@@ -275,3 +270,79 @@ margin-bottom: 16px;
 }
 
 
+.footer {
+    background: linear-gradient(180deg, #02162d 0%, #010f1f 100%);
+    color: #ffffff;
+    padding: 40px 70px 20px;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.footer-social {
+    text-align: right;
+}
+
+.footer-social p {
+    font-size: 16px;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.social-icons {
+    display: flex;
+    gap: 14px;
+    justify-content: flex-end;
+}
+
+.social-icons a {
+    width: 32px;
+    height: 32px;
+    border: 1px solid #ffffff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    font-size: 14px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.social-icons a:hover {
+    background-color: #4caf50;
+    border-color: #4caf50;
+    color: #ffffff;
+}
+
+.footer-line {
+    margin: 30px 0 15px;
+    height: 2px;
+    background-color:#001931;
+}
+
+.footer-bottom {
+    text-align: center;
+    font-size: 14px;
+    color: #d1d5db;
+}
+
+@media (max-width: 768px) {
+    .footer-top {
+        flex-direction: column;
+        gap: 25px;
+        text-align: center;
+    }
+
+    .footer-social {
+        text-align: center;
+    }
+
+    .social-icons {
+        justify-content: center;
+    }
+}
