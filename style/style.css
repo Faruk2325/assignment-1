@@ -13,11 +13,9 @@ background-color: #FFFFFF;
     border: none;
     border-radius: 4px;
     padding: 12.5px 16px;
-    color: #FFFFFF;
-}
-
-
-
+    color: #FFFFFF;}
+.first-bnt:hover{
+    cursor: pointer;}
 
 
 /*main style*/
@@ -77,16 +75,25 @@ background-position: center;
 
     background-color: #469165;
     padding: 12px 16px; color: #FFFFFF; border: none; border-radius: 4px;
-    display: inline-flex; align-items: center;gap: 10px; 
+    display: inline-flex; align-items: center;gap: 10px;
 }
+.btn-primar:hover{
+    cursor: pointer;
+}
+
 .hero .btn-secondary{
 background: transparent;
-padding: 12px 16px; border: 1px solid #FFFFFF; border-radius: 4px; color: #FFFFFF; gap: 10px; margin-right: 10px; font-size: 16px;
+padding: 12px 16px;
+ border: 1px solid #FFFFFF;
+border-radius: 4px;
+color: #FFFFFF; gap: 10px; 
+margin-right: 10px; 
+font-size: 16px;
 }
 
-
-
-
+.btn-secondary:hover{
+    cursor: pointer;
+}
 
 .grid .card .icon{background-color: #F95555;}
 
@@ -125,8 +132,12 @@ padding: 12px 16px; border: 1px solid #FFFFFF; border-radius: 4px; color: #FFFFF
     border-radius:8px;
     border: 1px solid #e6e6e6;
 }
-.card h3{ font-size: 24px; font-weight: 600px;}
-.card p{ font-size: 16px; color: #627382; font-weight: 400px;
+.card h3{ font-size: 24px; 
+    font-weight: 600px;}
+
+.card p{ font-size: 16px; 
+    color: #627382;
+     font-weight: 400px;
 
 }
 
@@ -144,7 +155,7 @@ padding: 12px 16px; border: 1px solid #FFFFFF; border-radius: 4px; color: #FFFFF
 .brain {
     width: 85%;
     max-width: 1360px;
-  padding: 120px 120px;
+  padding: 120px;
 }
 
 .container {
@@ -174,17 +185,21 @@ padding: 12px 16px; border: 1px solid #FFFFFF; border-radius: 4px; color: #FFFFF
 .label {
   color: #469165;
     font-size: 16px;
+    margin-bottom: 16px;
 
 }
 
 .content h1 {
   font-size: 48px;font-weight: bold;
-  color: #001931
+  color: #001931;
+  margin-bottom: 16px;
 }
 
 .description {
   color:#627382;
   font-size: 16px;
+  margin-bottom: 40px;
+
   
 
 }
@@ -202,7 +217,61 @@ display: flex;
 align-items: center;
 gap: 16px;
 margin-bottom: 16px;
+}
 
+.features i{ color: #30B868;}
+
+
+.wrap {
+    padding: 120px;
 }
-.features i{ color: #30B868;
+
+.box {
+    max-width:1360px;
+    margin: auto;
+    background: #F7F6F2;
+    border-radius: 12px;
+    padding:40px 80px;
+    text-align: center;
 }
+
+.title {
+    font-size: 40px;
+    font-weight:bold;
+    color: #001931;
+    margin-bottom: 16px;
+}
+
+.text {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #627382;
+    margin-bottom:24px;
+}
+
+.last-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: #469165;
+    color: #FFFFFF;
+    padding: 12px 16px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 4px;
+    text-decoration: none;
+    margin-bottom: 16px;
+    
+}
+
+.btn:hover { 
+    background:#469165;cursor: pointer;
+}
+
+
+.note {
+    font-size: 16px;
+    color: #627382;
+}
+
+
